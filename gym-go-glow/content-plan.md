@@ -37,3 +37,41 @@ noch keine fertige tasche, nur farbmuster, die uns gerade nicht loslassen. welch
 **Visual-/Reel-Konzept:** Schnelle Schnittfolge (3–4 Clips) zwischen verschiedenen Farbmustern/Stoffswatches in Neontönen, die nacheinander ins Bild gehalten werden, mit Text-Overlay im POV-Stil ("pov: …"). Letzter Clip zeigt die Muster nebeneinander auf grauem Hintergrund, um den Kontrast zum typischen Gym-Einheitslook zu betonen. Trend-Sound/Transition-Effekt statt Voiceover, kein Produkt- oder Markenname im Bild.
 
 **Begründung:** Gleiche Content-Säule wie der Instagram-Post (Farbe als Differenzierung), aber TikTok-nativer Hook (POV-Trend, schnellere Schnitte) statt Reel-Ästhetik, um auf der Plattform organisch zu wirken und keine 1:1-Dopplung des IG-Posts zu sein.
+
+---
+
+## 2026-12-21 — Montag: Problem-Awareness
+
+### Instagram — Reel
+
+**Format:** Reel (15–20 Sek., vertikal)
+
+**Caption:**
+Fünf minuten nach dem training sieht jede tasche gleich aus: ein einziges durcheinander.
+
+Die nassen schuhe liegen quer über der sauberen kleidung, das handtuch ist feucht genug, um gleich alles andere mitzunässen, und ganz unten verschwindet die kleine tasche mit kosmetik – natürlich genau die, die du jetzt sofort brauchst. Am ende kippst du eh alles auf die bank und sortierst von vorne.
+
+Wie sieht der boden deiner tasche nach dem training aus? Schreib's uns in die kommentare.
+
+**Hashtags:** #sporttasche #gymbag #nachdemtraining #umkleide #fitnessalltag #alltagschaos #kramen
+
+**Visual-/Reel-Konzept:** POV-Aufnahme von Händen, die eine x-beliebige, unbeschriftete graue/schwarze Sporttasche durchwühlen: nasse Schuhe liegen auf gefalteter Kleidung, ein tropfendes Handtuch berührt alles andere, lose Kosmetikartikel sind über den Boden verteilt. Schnelle, leicht genervte Schnitte, kein Markenlogo, keine fertige Lösung im Bild – die Szene endet bewusst mitten im Chaos, nicht mit einer Auflösung.
+
+**Begründung:** Montags-Säule "Problem-Awareness" – zeigt das alltägliche Durcheinander einer normalen Sporttasche (nasses neben sauberem, Schuhe ohne eigenen Platz, Kosmetik verloren im Hauptfach), ohne Produkt oder Lösung zu zeigen oder zu versprechen. Baut implizit Spannung für die späteren Modul-USPs auf (eigenes Zuhause für Schuhe/Nasses/Make-up), ohne sie hier zu nennen.
+
+---
+
+### TikTok — Video
+
+**Format:** Video (15 Sek., Listicle-/Text-Overlay-Trend, vertikal)
+
+**Caption:**
+dinge, die in meiner tasche ständig nebeneinander landen, obwohl sie es echt nicht sollten
+
+nasse schuhe direkt neben dem outfit für danach, make-up irgendwo zwischen allem verteilt, und ein handtuch, das den rest gleich mitnässt. sag mir, dass es bei dir genauso aussieht.
+
+**Hashtags:** #sporttasche #gymbag #fitnessalltag #relatable #nachdemtraining #chaos
+
+**Visual-/Reel-Konzept:** Drei schnelle Clips im Listicle-Stil mit großem Text-Overlay ("nummer 1", "nummer 2", "nummer 3"): nasse Schuhe auf trockener Kleidung, lose Kosmetik zwischen Sportsachen, ein durchnässtes Handtuch mitten im Hauptfach. Whip-Pan-Übergänge, Trend-Sound statt Voiceover, kein Bag-Reveal und kein Markenbezug – endet auf dem dritten Chaos-Clip, nicht auf einer Lösung.
+
+**Begründung:** Gleiche Montags-Säule wie der Instagram-Post, aber mit TikTok-nativem Listicle-Hook statt POV-Kamerafahrt, damit beide Entwürfe denselben Problem-Winkel ohne Hook- oder Bildwiederholung zueinander (und zum Freitags-Batch) nutzen.
