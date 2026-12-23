@@ -75,3 +75,41 @@ nasse schuhe direkt neben dem outfit für danach, make-up irgendwo zwischen alle
 **Visual-/Reel-Konzept:** Drei schnelle Clips im Listicle-Stil mit großem Text-Overlay ("nummer 1", "nummer 2", "nummer 3"): nasse Schuhe auf trockener Kleidung, lose Kosmetik zwischen Sportsachen, ein durchnässtes Handtuch mitten im Hauptfach. Whip-Pan-Übergänge, Trend-Sound statt Voiceover, kein Bag-Reveal und kein Markenbezug – endet auf dem dritten Chaos-Clip, nicht auf einer Lösung.
 
 **Begründung:** Gleiche Montags-Säule wie der Instagram-Post, aber mit TikTok-nativem Listicle-Hook statt POV-Kamerafahrt, damit beide Entwürfe denselben Problem-Winkel ohne Hook- oder Bildwiederholung zueinander (und zum Freitags-Batch) nutzen.
+
+---
+
+## 2026-12-23 — Mittwoch: Community-Frage
+
+### Instagram — Carousel
+
+**Format:** Carousel (3 Slides, quadratisch/vertikal)
+
+**Caption:**
+Ehrliche frage an alle, die regelmäßig ins gym gehen.
+
+Wie viele taschen schleppst du aktuell mit hin? Eine für den sport, eine für duschzeug, vielleicht noch eine extra fürs make-up danach?
+
+Wir sammeln gerade echten input, bevor wir überhaupt irgendwas entscheiden. Eine, zwei oder mehr – schreib's uns in die kommentare.
+
+**Hashtags:** #sporttasche #gymbag #fitnessalltag #umkleide #frageanlich #community #gymlife
+
+**Visual-/Reel-Konzept:** Drei Slides mit weichem, neutralem Farbverlauf-Hintergrund (keine finale Farbaussage, nur Mood) und großer, zentrierter Sentence-Case-Typo. Slide 1 zeigt die Kernfrage, Slide 2 den Kontextsatz, Slide 3 eine simple Antwortauswahl als abstrakte Taschen-Silhouetten-Icons (1, 2, 3+) ohne Produkt- oder Markenabbildung. Keine echte Tasche, kein Logo im Bild.
+
+**Begründung:** Mittwochs-Säule "Community-Frage/Marktforschung". Die Frage nach der Anzahl mitgeschleppter Taschen liefert echten Research-Input zum Alltag der Zielgruppe, ohne das Produkt zu zeigen oder die Zielgruppe als bestätigten Fakt zu benennen; der implizite Bezug zum Mehrfach-Taschen-Problem bereitet spätere USP-Kommunikation vor, ohne sie hier vorwegzunehmen.
+
+---
+
+### TikTok — Video
+
+**Format:** Video (15–20 Sek., Talking-Head/Text-Overlay, vertikal)
+
+**Caption:**
+was nervt dich am meisten an deiner aktuellen sporttasche?
+
+ehrlich, wir wollen es wissen, bevor wir weitermachen. schreib's uns in die kommentare.
+
+**Hashtags:** #sporttasche #gymbag #frageanlich #community #fitnessalltag #relatable
+
+**Visual-/Reel-Konzept:** Eine Person spricht locker direkt in die Kamera (neutrales Setting, z.B. zuhause oder vor einem unbeschrifteten Spind) und stellt die Frage mit echter Neugier, großes Text-Overlay wiederholt die Kernfrage. Schneller Cutaway zu einem Standbild mit Kommentar-Icon-Grafik als Aufforderung zu antworten. Kein Produkt, keine Marke, kein Logo im Bild oder Text.
+
+**Begründung:** Gleiche Mittwochs-Säule wie der Instagram-Post, aber anderer Marktforschungs-Winkel (größter Pain Point statt Anzahl der Taschen) und TikTok-nativer Talking-Head-Hook statt Carousel, damit beide Entwürfe sich weder im Hook noch im Bildkonzept wiederholen.
