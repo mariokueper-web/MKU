@@ -113,3 +113,41 @@ ehrlich, wir wollen es wissen, bevor wir weitermachen. schreib's uns in die komm
 **Visual-/Reel-Konzept:** Eine Person spricht locker direkt in die Kamera (neutrales Setting, z.B. zuhause oder vor einem unbeschrifteten Spind) und stellt die Frage mit echter Neugier, großes Text-Overlay wiederholt die Kernfrage. Schneller Cutaway zu einem Standbild mit Kommentar-Icon-Grafik als Aufforderung zu antworten. Kein Produkt, keine Marke, kein Logo im Bild oder Text.
 
 **Begründung:** Gleiche Mittwochs-Säule wie der Instagram-Post, aber anderer Marktforschungs-Winkel (größter Pain Point statt Anzahl der Taschen) und TikTok-nativer Talking-Head-Hook statt Carousel, damit beide Entwürfe sich weder im Hook noch im Bildkonzept wiederholen.
+
+---
+
+## 2026-12-25 — Freitag: Build-in-Public (gerade KW 52)
+
+### Instagram — Carousel
+
+**Format:** Carousel (4 Slides, vertikal)
+
+**Caption:**
+Ein Ausschnitt vom Design-Tisch, nicht aus dem Showroom.
+
+Gerade liegen bei uns zwei Reißverschluss-Varianten nebeneinander: ein kräftiger Neon-Ton und ein ruhigerer roségoldener. Beide liegen auf denselben Stoffmustern, damit wir sehen, wie sie sich im Licht und im Alltag schlagen. Nichts davon ist entschieden, geschweige denn fertig – reine Entwicklungsarbeit.
+
+Welche Richtung würde dich eher ansprechen: der laute Neon-Zip oder der ruhigere roségoldene?
+
+**Hashtags:** #designprozess #buildinpublic #materialtest #entwicklungsarbeit #hinterdenkulissen #farbtest #designtisch
+
+**Visual-/Reel-Konzept:** Nahaufnahmen zweier Reißverschluss-Muster (Neon-Gelb und Roségold) nebeneinander auf denselben Stoffmustern, dazu handschriftliche Notizen/Klebezettel mit Für-und-Wider-Stichworten auf dem Tisch verteilt. Keine komplette Tasche im Bild, kein Markenname oder Logo sichtbar; letzte Slide zeigt beide Varianten direkt nebeneinander mit einem offenen Fragezeichen statt einer Antwort.
+
+**Begründung:** Nutzt die Freitags-Säule "Build-in-Public" (gerade ISO-KW, alternierend zur letzten Freitags-Ausgabe vom 2026-12-18, die die ungerade-KW-Variante "Farbe als Wiedererkennung" belegte). USP-Winkel: Farbe/Beschläge als zentrales Differenzierungsmerkmal, hier aber als offene, noch nicht getroffene Designentscheidung gezeigt statt als fertiges Feature – ohne Herstellernennung und ohne Finalitäts-Aussage zur Farbe.
+
+---
+
+### TikTok — Video
+
+**Format:** Video (10–15 Sek., Stop-Motion-/Swap-Trend, vertikal)
+
+**Caption:**
+zwei reißverschluss-farben, eine entscheidung, die wir noch nicht getroffen haben
+
+neon-gelb oder roségold? beide liegen gerade auf unserem tisch. sag uns, welcher zip dich eher abholen würde
+
+**Hashtags:** #buildinpublic #designprozess #materialtest #farbtest #entwicklungsarbeit #hinterdenkulissen
+
+**Visual-/Reel-Konzept:** Stop-motion-artige Sequenz, in der eine Hand abwechselnd den neongelben und den roségoldenen Reißverschluss-Zipper auf dasselbe Stoffmuster legt, dazu Text-Overlay "option a" / "option b". Letzter Clip zeigt beide Varianten nebeneinander mit einem Fragezeichen-Overlay statt einer Antwort. Trend-Sound/Transition-Effekt statt Voiceover, kein Markenname, keine fertige Tasche im Bild.
+
+**Begründung:** Gleiche Build-in-Public-Säule wie der Instagram-Post, aber mit TikTok-nativem Stop-Motion-/Swap-Hook statt Carousel-Ästhetik, damit sich beide Entwürfe nicht im Format wiederholen; nutzt denselben Reißverschluss-Entscheidungs-Winkel direkter und schneller für die Plattform.
