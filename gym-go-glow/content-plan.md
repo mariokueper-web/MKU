@@ -151,3 +151,41 @@ neon-gelb oder roségold? beide liegen gerade auf unserem tisch. sag uns, welche
 **Visual-/Reel-Konzept:** Stop-motion-artige Sequenz, in der eine Hand abwechselnd den neongelben und den roségoldenen Reißverschluss-Zipper auf dasselbe Stoffmuster legt, dazu Text-Overlay "option a" / "option b". Letzter Clip zeigt beide Varianten nebeneinander mit einem Fragezeichen-Overlay statt einer Antwort. Trend-Sound/Transition-Effekt statt Voiceover, kein Markenname, keine fertige Tasche im Bild.
 
 **Begründung:** Gleiche Build-in-Public-Säule wie der Instagram-Post, aber mit TikTok-nativem Stop-Motion-/Swap-Hook statt Carousel-Ästhetik, damit sich beide Entwürfe nicht im Format wiederholen; nutzt denselben Reißverschluss-Entscheidungs-Winkel direkter und schneller für die Plattform.
+
+---
+
+## 2026-12-28 — Montag: Problem-Awareness
+
+### Instagram — Reel
+
+**Format:** Reel (15–20 Sek., vertikal)
+
+**Caption:**
+Dein handy klingelt irgendwo in der tasche, und du weißt nicht mal, in welcher ecke.
+
+Du tastest dich durch stoffschichten, findest erst die verknoteten kopfhörer, dann einen einzelnen socken, und als das handy endlich in der hand liegt, ist der anruf längst weg. Wertsachen haben in den meisten taschen einfach keinen festen platz – sie landen da, wo gerade noch lücke war.
+
+Wo taucht dein handy in deiner tasche meistens auf – ganz oben, ganz unten, oder irgendwo dazwischen? Sag's uns in den kommentaren.
+
+**Hashtags:** #sporttasche #gymbag #fitnessalltag #umkleide #alltagschaos #kramen #handyimgym
+
+**Visual-/Reel-Konzept:** POV-Aufnahme von Händen, die in einer x-beliebigen, unbeschrifteten grauen/schwarzen Sporttasche wühlen, während ein Handy spürbar vibriert (gedämpftes Klopfgeräusch) – vorbei an verknoteten Kopfhörern, einem losen Socken, einem rollenden Deo-Stick, bis das Handy auftaucht und der Bildschirm einen verpassten Anruf zeigt. Kein Bag-Reveal, kein Logo, keine Lösung im Bild – die Szene endet auf dem verpassten Anruf.
+
+**Begründung:** Montags-Säule "Problem-Awareness" mit neuem Winkel (verlegte Wertsachen/Handy statt nasse Schuhe wie am 21.12.) – deutet implizit auf das Thema "fester Platz für Wertsachen" hin, ohne ein Produkt, ein Modul oder eine Lösung zu zeigen oder zu benennen.
+
+---
+
+### TikTok — Video
+
+**Format:** Video (12–15 Sek., "wenn du…"-Trend mit Text-Overlay, vertikal)
+
+**Caption:**
+wenn du am drehkreuz stehst und die ganze tasche ausräumen musst, nur um die mitgliedskarte zu finden
+
+die schlange hinter dir wächst, du wühlst durch alles, und die karte lag natürlich ganz unten. kennt ihr das.
+
+**Hashtags:** #gymbag #sporttasche #fitnessalltag #relatable #umkleide #chaos
+
+**Visual-/Reel-Konzept:** An einem Drehkreuz/Empfang fummelt eine Person hektisch in einer überfüllten, unbeschrifteten Tasche, während Schlüssel, ein Lippenbalsam und ein Haargummi auf den Boden fallen; im Hintergrund wird eine wartende Schlange angedeutet. Der Clip endet, sobald die Karte ganz unten gefunden wird – kein Bag-Reveal, kein Markenbezug, keine Auflösung des Chaos.
+
+**Begründung:** Gleiche Montags-Säule wie der Instagram-Post, aber anderer Problem-Teilaspekt (Zugangskarte am Eingang statt Handy-Anruf) und TikTok-nativer "wenn du…"-Meme-Hook statt POV-Kamerafahrt, damit sich beide Entwürfe weder im Hook noch im Bildkonzept untereinander oder mit dem Montags-Batch vom 21.12. wiederholen.
