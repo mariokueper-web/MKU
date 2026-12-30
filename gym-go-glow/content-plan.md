@@ -189,3 +189,41 @@ die schlange hinter dir wächst, du wühlst durch alles, und die karte lag natü
 **Visual-/Reel-Konzept:** An einem Drehkreuz/Empfang fummelt eine Person hektisch in einer überfüllten, unbeschrifteten Tasche, während Schlüssel, ein Lippenbalsam und ein Haargummi auf den Boden fallen; im Hintergrund wird eine wartende Schlange angedeutet. Der Clip endet, sobald die Karte ganz unten gefunden wird – kein Bag-Reveal, kein Markenbezug, keine Auflösung des Chaos.
 
 **Begründung:** Gleiche Montags-Säule wie der Instagram-Post, aber anderer Problem-Teilaspekt (Zugangskarte am Eingang statt Handy-Anruf) und TikTok-nativer "wenn du…"-Meme-Hook statt POV-Kamerafahrt, damit sich beide Entwürfe weder im Hook noch im Bildkonzept untereinander oder mit dem Montags-Batch vom 21.12. wiederholen.
+
+---
+
+## 2026-12-30 — Mittwoch: Community-Frage
+
+### Instagram — Feed-Post
+
+**Format:** Feed-Post (einzelnes Bild, Zitat-/Frage-Karte, quadratisch)
+
+**Caption:**
+Ehrliche frage an alle, die nach dem training nicht einfach aufs sofa fallen.
+
+Was passiert bei dir direkt danach – ziehst du dich im studio komplett um und gehst weiter in den tag, oder fährst du erstmal nach hause, bevor irgendwas ansteht?
+
+Uns interessiert ehrlich, wie unterschiedlich der alltag nach dem training aussieht. Schreib's uns in die kommentare.
+
+**Hashtags:** #sporttasche #gymbag #fitnessalltag #frageanlich #community #alltagnachdemtraining #umkleide
+
+**Visual-/Reel-Konzept:** Einzelnes, ruhiges Bild mit weichem, neutralem Farbverlauf-Hintergrund (keine finale Farbaussage, nur Mood) und großer, zentrierter Sentence-Case-Frage als Typo-Zitatkarte. Kein Taschenbild, kein Logo, keine Personen – reine Text-auf-Fläche-Ästhetik, die zum Antworten einlädt.
+
+**Begründung:** Mittwochs-Säule "Community-Frage/Marktforschung" mit neuem Winkel (Alltagsrhythmus direkt nach dem Training: weiter in den Tag vs. erst nach Hause) gegenüber den bisherigen Mittwochs-Fragen (Taschenanzahl am 23.12., größter Pain Point am 23.12.). Die Frage liefert echten Research-Input zum möglichen Gym→Büro/Abend-Übergang, ohne diesen Nutzungskontext oder die Zielgruppe als bestätigten Fakt zu behaupten – reine offene Frage, kein Produkt im Bild.
+
+---
+
+### TikTok — Video
+
+**Format:** Video (10–15 Sek., Talking-Head/Ja-Nein-Umfrage-Trend, vertikal)
+
+**Caption:**
+ehrlich, wer von euch hat schon mal eine extra kleine tasche nur fürs duschzeug oder make-up mitgeschleppt, weil in der großen kein platz mehr war
+
+will's wirklich wissen, ja oder nein
+
+**Hashtags:** #gymbag #sporttasche #fitnessalltag #frageanlich #community #relatable
+
+**Visual-/Reel-Konzept:** Eine Person spricht locker direkt in die Kamera (neutrales Setting, kein Studio-Branding) und stellt die Ja-Nein-Frage, dazu ein großes Umfrage-Sticker-Overlay ("ja" / "nein") wie bei nativen TikTok-Umfragen. Kein Taschenbild, kein Produkt, kein Markenbezug im Bild oder Text – endet auf der offenen Frage, nicht auf einer Antwort oder Lösung.
+
+**Begründung:** Gleiche Mittwochs-Säule wie der Instagram-Post, aber anderer Marktforschungs-Winkel (Mehrfach-Taschen-Bedarf für Duschzeug/Make-up statt Taschenanzahl oder größter Pain Point aus den bisherigen Mittwochs-Batches) und TikTok-nativer Ja-Nein-Umfrage-Hook statt Zitatkarte. Testet indirekt das Interesse an einem eigenen, herausnehmbaren Modul für Duschzeug/Make-up, ohne es zu zeigen, zu benennen oder als Lösung zu versprechen.
